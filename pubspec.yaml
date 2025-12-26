@@ -1,0 +1,20 @@
+name: rttm_ai
+description: AI Plant Disease Detection Demo App
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_picker: ^1.0.7
+  http: ^1.2.0
+  flutter_spinkit: ^5.2.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
